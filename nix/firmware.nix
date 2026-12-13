@@ -11,7 +11,7 @@ buildSplitKeyboard {
   board = "nice_nano@2.0.0//zmk";
   shield = "sofle_%PART% nice_view_adapter nice_view";
 
-  zephyrDepsHash = "sha256-9lG6PYOk06zRdVpPMMVftb4+jCdhDRFbXpiMrV6i5ls=";
+  zephyrDepsHash = "sha256-9PSg0/+XBlTk+wFyi6B9r7zHp3un0jnFyvyfrXwj9JU=";
 
   meta = with lib; {
     description = "Keyboard firmware for Sofle RGB with nice!view screens";
